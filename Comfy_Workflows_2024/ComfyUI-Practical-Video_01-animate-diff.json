@@ -1,0 +1,9507 @@
+{
+  "last_node_id": 710,
+  "last_link_id": 1152,
+  "nodes": [
+    {
+      "id": 163,
+      "type": "Reroute",
+      "pos": [
+        1976.7663556142707,
+        6593.426772499898
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 115,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 278
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "LATENT",
+          "links": [
+            279
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 407,
+      "type": "GetNode",
+      "pos": [
+        -2007.7059472669048,
+        2075.2729516472264
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 0,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            679,
+            680
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_Clip",
+      "properties": {},
+      "widgets_values": [
+        "Clip"
+      ]
+    },
+    {
+      "id": 401,
+      "type": "Reroute",
+      "pos": [
+        -3216.664916572687,
+        1895.8373188533237
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 69,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 733
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "MODEL",
+          "links": [
+            732
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 383,
+      "type": "ADE_AnimateDiffUniformContextOptions",
+      "pos": [
+        -3182.099382722,
+        2069.7447978305536
+      ],
+      "size": {
+        "0": 310.79998779296875,
+        "1": 270
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 1,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "prev_context",
+          "type": "CONTEXT_OPTIONS",
+          "link": null
+        },
+        {
+          "name": "view_opts",
+          "type": "VIEW_OPTS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTEXT_OPTIONS",
+          "type": "CONTEXT_OPTIONS",
+          "links": [
+            712
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ADE_AnimateDiffUniformContextOptions"
+      },
+      "widgets_values": [
+        12,
+        3,
+        3,
+        "uniform",
+        false,
+        "flat",
+        false,
+        0,
+        1,
+        ""
+      ]
+    },
+    {
+      "id": 365,
+      "type": "Reroute",
+      "pos": [
+        -1432.912839599482,
+        6307.957880025555
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 76,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 656
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "IMAGE",
+          "links": [
+            787
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 364,
+      "type": "Reroute",
+      "pos": [
+        -1238.912839599481,
+        6522.957880025555
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 80,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 654
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "MASK",
+          "links": [
+            788
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 350,
+      "type": "IPAdapter",
+      "pos": [
+        -1119.912839599481,
+        5720.957880025555
+      ],
+      "size": {
+        "0": 315,
+        "1": 190
+      },
+      "flags": {},
+      "order": 154,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 786,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": 640
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 789
+        },
+        {
+          "name": "attn_mask",
+          "type": "MASK",
+          "link": 790
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            635
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "IPAdapter"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1,
+        "standard"
+      ]
+    },
+    {
+      "id": 485,
+      "type": "VAEDecode",
+      "pos": [
+        -630,
+        490
+      ],
+      "size": {
+        "0": 210,
+        "1": 46
+      },
+      "flags": {},
+      "order": 122,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 836
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 841
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            838,
+            840
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 484,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1820,
+        540
+      ],
+      "size": {
+        "0": 425.27801513671875,
+        "1": 180.6060791015625
+      },
+      "flags": {},
+      "order": 67,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 835
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            833
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "easynegative, badhandv4, (low quality, worst quality:1.4), poorly drawn hands, bad anatomy, monochrome,  long body , bad anatomy, liquid body, malformed, mutated, anatomical nonsense, bad proportions, uncoordinated body, unnatural body, disfigured, ugly, gross proportions, mutation, disfigured, deformed,  mutation, poorlydrawn, bad hand, mutated hand, bad fingers, mutated fingers,   badhandv4, liquid tongue, long neck, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, bad hairs, poorly drawn hairs, fused hairs, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, bad mouth, fused mouth, poorly drawn mouth, bad tongue, big mouth, bad perspective, bad objects placement, NSFW, bad weapon, fused weapon, extra weapons, poorly weapon, bad sword, poor sword, bag, lights on, confetti, reflections, sunlight, sunlight reflections, multiple limbs"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 469,
+      "type": "GetNode",
+      "pos": [
+        4659.610087404534,
+        5528.291352239796
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 2,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            879
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_Model",
+      "properties": {},
+      "widgets_values": [
+        "Model"
+      ]
+    },
+    {
+      "id": 522,
+      "type": "BlurMaskFast",
+      "pos": [
+        4934.564592097451,
+        6084.66583401369
+      ],
+      "size": {
+        "0": 315,
+        "1": 82
+      },
+      "flags": {},
+      "order": 82,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "masks",
+          "type": "MASK",
+          "link": 890
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BlurMaskFast"
+      },
+      "widgets_values": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": 317,
+      "type": "IPAdapter",
+      "pos": [
+        -1549.3395603768492,
+        5701.6731102976955
+      ],
+      "size": {
+        "0": 315,
+        "1": 190
+      },
+      "flags": {},
+      "order": 147,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 583,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": 581
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 787
+        },
+        {
+          "name": "attn_mask",
+          "type": "MASK",
+          "link": 788
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            786
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "IPAdapter"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1,
+        "standard"
+      ]
+    },
+    {
+      "id": 526,
+      "type": "InvertMask",
+      "pos": [
+        5859.454660203853,
+        6153.311927541373
+      ],
+      "size": {
+        "0": 210,
+        "1": 26
+      },
+      "flags": {},
+      "order": 144,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 923
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            895
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "InvertMask"
+      }
+    },
+    {
+      "id": 10,
+      "type": "VAEDecode",
+      "pos": [
+        2498.6604396231514,
+        5778.6731102976955
+      ],
+      "size": {
+        "0": 210,
+        "1": 46
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 153,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 9
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 675
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            947
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 575,
+      "type": "RemapRange",
+      "pos": [
+        2562.6604396231514,
+        5531.6731102976955
+      ],
+      "size": {
+        "0": 315,
+        "1": 82
+      },
+      "flags": {},
+      "order": 158,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 947
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            948
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RemapRange"
+      },
+      "widgets_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 507,
+      "type": "IPAdapter",
+      "pos": [
+        5403.454660203853,
+        5533.311927541373
+      ],
+      "size": {
+        "0": 315,
+        "1": 190
+      },
+      "flags": {},
+      "order": 143,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 866,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": 867
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 880
+        },
+        {
+          "name": "attn_mask",
+          "type": "MASK",
+          "link": 916
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            893
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "IPAdapter"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1,
+        "standard"
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 525,
+      "type": "IPAdapter",
+      "pos": [
+        6006.454660203853,
+        5540.311927541373
+      ],
+      "size": {
+        "0": 315,
+        "1": 190
+      },
+      "flags": {},
+      "order": 152,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 893,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": 898
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 897
+        },
+        {
+          "name": "attn_mask",
+          "type": "MASK",
+          "link": 895
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            969
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "IPAdapter"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1,
+        "standard"
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 536,
+      "type": "Reroute",
+      "pos": [
+        4479.454660203853,
+        6627.311927541373
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 109,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 1016
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "IMAGE",
+          "links": [
+            913
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 346,
+      "type": "MaskPreview+",
+      "pos": [
+        -1435.3395603768492,
+        6434.6731102976955
+      ],
+      "size": {
+        "0": 152.56886291503906,
+        "1": 246
+      },
+      "flags": {},
+      "order": 78,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 629
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskPreview+"
+      }
+    },
+    {
+      "id": 24,
+      "type": "ControlNetApplyAdvanced",
+      "pos": [
+        1330.6604396231512,
+        5818.6731102976955
+      ],
+      "size": {
+        "0": 315,
+        "1": 166
+      },
+      "flags": {},
+      "order": 131,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 672
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 673
+        },
+        {
+          "name": "control_net",
+          "type": "CONTROL_NET",
+          "link": 28
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1139
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            610
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            611
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetApplyAdvanced"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 600,
+      "type": "ControlNetApplyAdvanced",
+      "pos": [
+        7551.721642836513,
+        5678.219090958932
+      ],
+      "size": {
+        "0": 315,
+        "1": 166
+      },
+      "flags": {},
+      "order": 136,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 990
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 991
+        },
+        {
+          "name": "control_net",
+          "type": "CONTROL_NET",
+          "link": 1005,
+          "slot_index": 2
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1001
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            1011
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            1012
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetApplyAdvanced"
+      },
+      "widgets_values": [
+        1,
+        0,
+        0.6
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 456,
+      "type": "VAEDecode",
+      "pos": [
+        8627.72164283654,
+        5562.219090958932
+      ],
+      "size": {
+        "0": 210,
+        "1": 46
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 160,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 805
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 795
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            793,
+            972,
+            1013
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 625,
+      "type": "GetNode",
+      "pos": [
+        9905.457761528105,
+        5844.394717052343
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 3,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1022
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_pos",
+      "properties": {},
+      "widgets_values": [
+        "pos"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 626,
+      "type": "GetNode",
+      "pos": [
+        9915.457761528105,
+        5954.394717052343
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 4,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1023
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_neg",
+      "properties": {},
+      "widgets_values": [
+        "neg"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 590,
+      "type": "UltimateSDUpscale",
+      "pos": [
+        10235.457761528105,
+        5564.394717052343
+      ],
+      "size": {
+        "0": 315,
+        "1": 826
+      },
+      "flags": {},
+      "order": 164,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 972
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 971
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 1022
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 1023
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 977
+        },
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 978,
+          "slot_index": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            979,
+            1019
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UltimateSDUpscale"
+      },
+      "widgets_values": [
+        2,
+        642732094129779,
+        "randomize",
+        20,
+        4,
+        "euler",
+        "ddim_uniform",
+        0.2,
+        "Linear",
+        512,
+        512,
+        8,
+        32,
+        "None",
+        1,
+        64,
+        8,
+        16,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 496,
+      "type": "VAEEncode",
+      "pos": [
+        3758.6604396231514,
+        5928.6731102976955
+      ],
+      "size": {
+        "0": 210,
+        "1": 46
+      },
+      "flags": {},
+      "order": 121,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "pixels",
+          "type": "IMAGE",
+          "link": 1018
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 908
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            949
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEEncode"
+      }
+    },
+    {
+      "id": 488,
+      "type": "EmptyLatentImage",
+      "pos": [
+        -1653,
+        863
+      ],
+      "size": {
+        "0": 315,
+        "1": 106
+      },
+      "flags": {},
+      "order": 5,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            834
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        512,
+        768,
+        10
+      ]
+    },
+    {
+      "id": 486,
+      "type": "SaveImage",
+      "pos": [
+        483,
+        127
+      ],
+      "size": {
+        "0": 427.108642578125,
+        "1": 459.74639892578125
+      },
+      "flags": {},
+      "order": 138,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 838
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 482,
+      "type": "KSampler",
+      "pos": [
+        -970,
+        480
+      ],
+      "size": {
+        "0": 315,
+        "1": 474
+      },
+      "flags": {},
+      "order": 102,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 831
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 832
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 833
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 834
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            836
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        44444444,
+        "fixed",
+        15,
+        5,
+        "dpmpp_3m_sde",
+        "karras",
+        1
+      ]
+    },
+    {
+      "id": 487,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1810,
+        210
+      ],
+      "size": {
+        "0": 402.5704345703125,
+        "1": 191.11740112304688
+      },
+      "flags": {},
+      "order": 68,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 839
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            832
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "masterpiece, best quality, mid shot, front view, concept art, 1girl, warrior outfit, pretty, running, curious, depth of field, global illumination, (epic composition, epic proportion), remove reflections, Chinatown street"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 545,
+      "type": "MaskToImage",
+      "pos": [
+        5776.66043962315,
+        6803.6731102976955
+      ],
+      "size": {
+        "0": 210,
+        "1": 26
+      },
+      "flags": {},
+      "order": 128,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 1037
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            920
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskToImage"
+      }
+    },
+    {
+      "id": 658,
+      "type": "GetNode",
+      "pos": [
+        13098,
+        8830
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 6,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1045
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_ModelBase",
+      "properties": {},
+      "widgets_values": [
+        "ModelBase"
+      ]
+    },
+    {
+      "id": 663,
+      "type": "GetNode",
+      "pos": [
+        13285.246628472189,
+        9342.512945610884
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 7,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1047,
+            1072
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_neg",
+      "properties": {},
+      "widgets_values": [
+        "neg"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 662,
+      "type": "GetNode",
+      "pos": [
+        13275.246628472189,
+        9232.512945610884
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 8,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1046,
+            1073
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_pos",
+      "properties": {},
+      "widgets_values": [
+        "pos"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 675,
+      "type": "GetNode",
+      "pos": [
+        13009.337956068022,
+        9648.240702348226
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 9,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            1075,
+            1076
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_vae",
+      "properties": {},
+      "widgets_values": [
+        "vae"
+      ]
+    },
+    {
+      "id": 659,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        13175,
+        9133
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 10,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "links": [
+            1048
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "RealESRGAN_x2plus.pth"
+      ]
+    },
+    {
+      "id": 677,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        13114,
+        9983
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 11,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "links": [
+            1083
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "RealESRGAN_x2plus.pth"
+      ]
+    },
+    {
+      "id": 622,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        10636.499698196443,
+        5640.515961380677
+      ],
+      "size": {
+        "0": 570.261474609375,
+        "1": 238
+      },
+      "flags": {},
+      "order": 167,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1019
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 12,
+        "loop_count": 0,
+        "filename_prefix": "LD_animation",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "LD_animation_00036.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif"
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 679,
+      "type": "VHS_LoadImagesPath",
+      "pos": [
+        12754.469164479151,
+        9987.310199042702
+      ],
+      "size": [
+        226.8000030517578,
+        194
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImagesPath"
+      },
+      "widgets_values": {
+        "directory": "C:\\Users\\HYPERWORKED\\AppData\\Roaming\\StabilityMatrix\\Packages\\ComfyUI\\output\\Girl_Run_HD",
+        "image_load_cap": 130,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": "image",
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 130,
+            "skip_first_images": 0,
+            "filename": "C:\\Users\\HYPERWORKED\\AppData\\Roaming\\StabilityMatrix\\Packages\\ComfyUI\\output\\Girl_Run_HD",
+            "type": "path",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 375,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1737.7059472669046,
+        2275.2729516472264
+      ],
+      "size": {
+        "0": 317.2237548828125,
+        "1": 319.89532470703125
+      },
+      "flags": {},
+      "order": 62,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 680
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1106
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "easynegative, badhandv4, (low quality, worst quality:1.4), poorly drawn hands, bad anatomy, monochrome,  long body , bad anatomy, liquid body, malformed, mutated, anatomical nonsense, bad proportions, uncoordinated body, unnatural body, disfigured, ugly, gross proportions, mutation, disfigured, deformed,  mutation, poorlydrawn, bad hand, mutated hand, bad fingers, mutated fingers,   badhandv4, liquid tongue, long neck, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, bad hairs, poorly drawn hairs, fused hairs, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, bad mouth, fused mouth, poorly drawn mouth, bad tongue, big mouth, bad perspective, bad objects placement, NSFW, bad weapon, fused weapon, extra weapons, poorly weapon, bad sword, poor sword, bag, lights on, confetti, reflections, sunlight, sunlight reflections, multiple limbs"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 450,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        2965.6604396231505,
+        6802.6731102976955
+      ],
+      "size": [
+        374.0975341796875,
+        783.1463012695312
+      ],
+      "flags": {},
+      "order": 86,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1032
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "Animation_Phase03",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "Animation_Phase03_00003.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif",
+            "frame_rate": 24
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 680,
+      "type": "GetNode",
+      "pos": [
+        13050,
+        9823
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 13,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1087
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_ModelBase",
+      "properties": {},
+      "widgets_values": [
+        "ModelBase"
+      ]
+    },
+    {
+      "id": 657,
+      "type": "UltimateSDUpscale",
+      "pos": [
+        13708,
+        8988
+      ],
+      "size": {
+        "0": 315,
+        "1": 826
+      },
+      "flags": {},
+      "order": 64,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1054
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1045
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 1046
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 1047
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 1075
+        },
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 1048,
+          "slot_index": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1056,
+            1090,
+            1092
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UltimateSDUpscale"
+      },
+      "widgets_values": [
+        2,
+        581596038659653,
+        "fixed",
+        30,
+        12,
+        "dpmpp_3m_sde",
+        "karras",
+        0.2,
+        "Linear",
+        512,
+        512,
+        8,
+        32,
+        "None",
+        1,
+        64,
+        8,
+        16,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 672,
+      "type": "UltimateSDUpscale",
+      "pos": [
+        13672,
+        9909
+      ],
+      "size": {
+        "0": 315,
+        "1": 826
+      },
+      "flags": {},
+      "order": 99,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1092
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1087
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 1073
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 1072
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 1076
+        },
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 1083,
+          "slot_index": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1091,
+            1096
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UltimateSDUpscale"
+      },
+      "widgets_values": [
+        2,
+        581596038659654,
+        "fixed",
+        30,
+        12,
+        "dpmpp_3m_sde",
+        "karras",
+        0.2,
+        "Linear",
+        512,
+        512,
+        8,
+        32,
+        "None",
+        1,
+        64,
+        8,
+        16,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 665,
+      "type": "LoadImage",
+      "pos": [
+        12635,
+        9010
+      ],
+      "size": {
+        "0": 315,
+        "1": 314.0002136230469
+      },
+      "flags": {},
+      "order": 14,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1054,
+            1082,
+            1097
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "GirlFinal_LD_00001_ (1).png",
+        "image"
+      ]
+    },
+    {
+      "id": 366,
+      "type": "PreviewImage",
+      "pos": [
+        -1611.3395603768492,
+        6418.6731102976955
+      ],
+      "size": {
+        "0": 140,
+        "1": 246
+      },
+      "flags": {},
+      "order": 77,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 660
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      }
+    },
+    {
+      "id": 352,
+      "type": "InvertMask",
+      "pos": [
+        -1640.3395603768492,
+        5999.6731102976955
+      ],
+      "size": {
+        "0": 140,
+        "1": 26
+      },
+      "flags": {},
+      "order": 79,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 637
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            658,
+            790
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "InvertMask"
+      }
+    },
+    {
+      "id": 363,
+      "type": "MaskPreview+",
+      "pos": [
+        -1635.3395603768492,
+        6088.6731102976955
+      ],
+      "size": {
+        "0": 140,
+        "1": 246
+      },
+      "flags": {},
+      "order": 106,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 658
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskPreview+"
+      }
+    },
+    {
+      "id": 540,
+      "type": "SaveImage",
+      "pos": [
+        6008.66043962315,
+        6798.6731102976955
+      ],
+      "size": {
+        "0": 315,
+        "1": 270.000244140625
+      },
+      "flags": {},
+      "order": 145,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 920
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "GirlRun_Mask"
+      ]
+    },
+    {
+      "id": 523,
+      "type": "MaskPreview+",
+      "pos": [
+        5886.66043962315,
+        6492.6731102976955
+      ],
+      "size": {
+        "0": 210,
+        "1": 246
+      },
+      "flags": {},
+      "order": 129,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 1038
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskPreview+"
+      }
+    },
+    {
+      "id": 618,
+      "type": "SaveImage",
+      "pos": [
+        8990.66043962318,
+        5831.6731102976955
+      ],
+      "size": {
+        "0": 315,
+        "1": 270.000244140625
+      },
+      "flags": {},
+      "order": 165,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1013
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "GirlFinal_LD"
+      ]
+    },
+    {
+      "id": 535,
+      "type": "Reroute",
+      "pos": [
+        5408.66043962315,
+        6150.6731102976955
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 127,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 1036
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "MASK",
+          "links": [
+            916,
+            923
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 457,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        8712.66043962318,
+        5729.6731102976955
+      ],
+      "size": [
+        210,
+        537
+      ],
+      "flags": {},
+      "order": 163,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 793
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 1,
+        "loop_count": 0,
+        "filename_prefix": "Animation_Phase03_2step",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "Animation_Phase03_2step_00004.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif",
+            "frame_rate": 1
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 681,
+      "type": "Image Comparer (rgthree)",
+      "pos": {
+        "0": 15339,
+        "1": 11344,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "size": {
+        "0": 1858.8399658203125,
+        "1": 2224.334716796875
+      },
+      "flags": {},
+      "order": 120,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_a",
+          "type": "IMAGE",
+          "link": 1097,
+          "dir": 3
+        },
+        {
+          "name": "image_b",
+          "type": "IMAGE",
+          "link": 1096,
+          "dir": 3
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "comparer_mode": "Slide"
+      },
+      "widgets_values": [
+        [
+          {
+            "url": "/view?filename=rgthree.compare._temp_ebmyl_00001_.png&type=temp&subfolder=&rand=0.16510132226451324",
+            "name": "A",
+            "selected": true
+          },
+          {
+            "url": "/view?filename=rgthree.compare._temp_ebmyl_00002_.png&type=temp&subfolder=&rand=0.35346746791099215",
+            "name": "B",
+            "selected": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": 666,
+      "type": "Image Comparer (rgthree)",
+      "pos": {
+        "0": 15343,
+        "1": 7991,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "size": {
+        "0": 1143.6373291015625,
+        "1": 888.629638671875
+      },
+      "flags": {},
+      "order": 98,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_a",
+          "type": "IMAGE",
+          "link": 1082,
+          "dir": 3
+        },
+        {
+          "name": "image_b",
+          "type": "IMAGE",
+          "link": 1056,
+          "dir": 3
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "comparer_mode": "Slide"
+      },
+      "widgets_values": [
+        [
+          {
+            "url": "/view?filename=rgthree.compare._temp_hhlam_00001_.png&type=temp&subfolder=&rand=0.09715395617840827",
+            "name": "A",
+            "selected": true
+          },
+          {
+            "url": "/view?filename=rgthree.compare._temp_hhlam_00002_.png&type=temp&subfolder=&rand=0.4659531417614078",
+            "name": "B",
+            "selected": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": 670,
+      "type": "Image Comparer (rgthree)",
+      "pos": {
+        "0": 15348,
+        "1": 9375,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "size": {
+        "0": 1162.9600830078125,
+        "1": 1348.434814453125
+      },
+      "flags": {},
+      "order": 119,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_a",
+          "type": "IMAGE",
+          "link": 1090,
+          "dir": 3
+        },
+        {
+          "name": "image_b",
+          "type": "IMAGE",
+          "link": 1091,
+          "dir": 3
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "comparer_mode": "Slide"
+      },
+      "widgets_values": [
+        [
+          {
+            "url": "/view?filename=rgthree.compare._temp_ehxlt_00001_.png&type=temp&subfolder=&rand=0.6149917753808531",
+            "name": "A",
+            "selected": true
+          },
+          {
+            "url": "/view?filename=rgthree.compare._temp_ehxlt_00002_.png&type=temp&subfolder=&rand=0.13050888776642267",
+            "name": "B",
+            "selected": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": 387,
+      "type": "Reroute",
+      "pos": [
+        -474.64274105971884,
+        2947.645026632894
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 100,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 701
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "LATENT",
+          "links": [
+            684
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 377,
+      "type": "EmptyLatentImage",
+      "pos": [
+        -700.6427410597192,
+        2939.645026632894
+      ],
+      "size": {
+        "0": 210,
+        "1": 100.5456771850586
+      },
+      "flags": {},
+      "order": 65,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "link": 842,
+          "widget": {
+            "name": "batch_size"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            701
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        512,
+        768,
+        16
+      ]
+    },
+    {
+      "id": 410,
+      "type": "GetNode",
+      "pos": [
+        -924.6427410597195,
+        2948.645026632894
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 15,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            842
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame"
+      ]
+    },
+    {
+      "id": 427,
+      "type": "ADE_AnimateDiffUniformContextOptions",
+      "pos": [
+        -3230.363093210572,
+        3916.7259883923507
+      ],
+      "size": {
+        "0": 310.79998779296875,
+        "1": 270
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 16,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "prev_context",
+          "type": "CONTEXT_OPTIONS",
+          "link": null
+        },
+        {
+          "name": "view_opts",
+          "type": "VIEW_OPTS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTEXT_OPTIONS",
+          "type": "CONTEXT_OPTIONS",
+          "links": [
+            768
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ADE_AnimateDiffUniformContextOptions"
+      },
+      "widgets_values": [
+        12,
+        3,
+        3,
+        "uniform",
+        false,
+        "flat",
+        false,
+        0,
+        1,
+        ""
+      ]
+    },
+    {
+      "id": 158,
+      "type": "FromBasicPipe_v2",
+      "pos": [
+        1977.6604396231492,
+        5530.6731102976955
+      ],
+      "size": {
+        "0": 267,
+        "1": 126
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 66,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "basic_pipe",
+          "type": "BASIC_PIPE",
+          "link": 596
+        }
+      ],
+      "outputs": [
+        {
+          "name": "basic_pipe",
+          "type": "BASIC_PIPE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            602
+          ],
+          "shape": 3,
+          "slot_index": 1
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "links": [
+            674
+          ],
+          "shape": 3,
+          "slot_index": 3
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [],
+          "shape": 3,
+          "slot_index": 4
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [],
+          "shape": 3,
+          "slot_index": 5
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "FromBasicPipe_v2"
+      }
+    },
+    {
+      "id": 369,
+      "type": "Reroute",
+      "pos": [
+        2319.6604396231514,
+        5614.6731102976955
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 101,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 674
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "VAE",
+          "links": [
+            675,
+            908
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 321,
+      "type": "GetNode",
+      "pos": [
+        1843.6604396231503,
+        5557.6731102976955
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 17,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "BASIC_PIPE",
+          "type": "BASIC_PIPE",
+          "links": [
+            596
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_Bpipe",
+      "properties": {},
+      "widgets_values": [
+        "Bpipe"
+      ]
+    },
+    {
+      "id": 458,
+      "type": "FromBasicPipe_v2",
+      "pos": [
+        6619.66043962315,
+        5530.6731102976955
+      ],
+      "size": {
+        "0": 267,
+        "1": 126
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 88,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "basic_pipe",
+          "type": "BASIC_PIPE",
+          "link": 794
+        }
+      ],
+      "outputs": [
+        {
+          "name": "basic_pipe",
+          "type": "BASIC_PIPE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [],
+          "shape": 3,
+          "slot_index": 1
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "links": [
+            795,
+            977
+          ],
+          "shape": 3,
+          "slot_index": 3
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            904
+          ],
+          "shape": 3,
+          "slot_index": 4
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            905
+          ],
+          "shape": 3,
+          "slot_index": 5
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "FromBasicPipe_v2"
+      }
+    },
+    {
+      "id": 491,
+      "type": "VAELoader",
+      "pos": [
+        -983,
+        318
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 18,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            841
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "vae-ft-mse-840000-ema-pruned.safetensors"
+      ]
+    },
+    {
+      "id": 483,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -2250,
+        520
+      ],
+      "size": {
+        "0": 315,
+        "1": 98
+      },
+      "flags": {},
+      "order": 19,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            831
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            835,
+            839
+          ],
+          "slot_index": 1
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [],
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "juggernaut_reborn.safetensors"
+      ]
+    },
+    {
+      "id": 30,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -4212.597416024092,
+        2100.038797357626
+      ],
+      "size": {
+        "0": 263.9574890136719,
+        "1": 98
+      },
+      "flags": {},
+      "order": 20,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            733,
+            1052
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            665
+          ],
+          "shape": 3,
+          "slot_index": 1
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "dreamshaper_8.safetensors"
+      ]
+    },
+    {
+      "id": 378,
+      "type": "VAEDecode",
+      "pos": [
+        302.71296283596894,
+        2148.6470789451328
+      ],
+      "size": {
+        "0": 210,
+        "1": 46
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 140,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 687
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 1109
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            708,
+            1104
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 489,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        103,
+        429
+      ],
+      "size": [
+        210,
+        537
+      ],
+      "flags": {},
+      "order": 139,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 840
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 12,
+        "loop_count": 0,
+        "filename_prefix": "LD_animation",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "LD_animation_00002.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif",
+            "frame_rate": 12
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 686,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        535,
+        2237
+      ],
+      "size": [
+        210,
+        537
+      ],
+      "flags": {},
+      "order": 149,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1104,
+          "slot_index": 0
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "animation_01_",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "animation_01__00001.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif",
+            "frame_rate": 24
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 373,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1757.7059472669046,
+        2035.2729516472248
+      ],
+      "size": {
+        "0": 330.95458984375,
+        "1": 138.66415405273438
+      },
+      "flags": {},
+      "order": 61,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 679
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1105
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "masterpiece, best quality, mid shot, front view, concept art, 1girl, warrior outfit, pretty, running, curious, depth of field, global illumination, (epic composition, epic proportion), remove reflections, Chinatown street"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 396,
+      "type": "ADE_AnimateDiffLoaderGen1",
+      "pos": [
+        -2761,
+        1909
+      ],
+      "size": {
+        "0": 315,
+        "1": 222
+      },
+      "flags": {},
+      "order": 103,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 732
+        },
+        {
+          "name": "context_options",
+          "type": "CONTEXT_OPTIONS",
+          "link": 712
+        },
+        {
+          "name": "motion_lora",
+          "type": "MOTION_LORA",
+          "link": null,
+          "slot_index": 2
+        },
+        {
+          "name": "ad_settings",
+          "type": "AD_SETTINGS",
+          "link": null,
+          "slot_index": 3
+        },
+        {
+          "name": "ad_keyframes",
+          "type": "AD_KEYFRAMES",
+          "link": null,
+          "slot_index": 4
+        },
+        {
+          "name": "sample_settings",
+          "type": "SAMPLE_SETTINGS",
+          "link": null
+        },
+        {
+          "name": "scale_multival",
+          "type": "MULTIVAL",
+          "link": null,
+          "slot_index": 6
+        },
+        {
+          "name": "effect_multival",
+          "type": "MULTIVAL",
+          "link": null,
+          "slot_index": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            710,
+            1107
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ADE_AnimateDiffLoaderGen1"
+      },
+      "widgets_values": [
+        "mm-Stabilized_mid.pth",
+        "sqrt_linear (AnimateDiff)"
+      ]
+    },
+    {
+      "id": 395,
+      "type": "FreeU_V2",
+      "pos": [
+        -2362,
+        2121
+      ],
+      "size": {
+        "0": 315,
+        "1": 130
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 123,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 710
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "FreeU_V2"
+      },
+      "widgets_values": [
+        1.3,
+        1.4,
+        0.9,
+        0.2
+      ]
+    },
+    {
+      "id": 367,
+      "type": "SetNode",
+      "pos": [
+        -3609,
+        2184
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 71,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "link": 665
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_Clip",
+      "properties": {
+        "previousName": "Clip"
+      },
+      "widgets_values": [
+        "Clip"
+      ]
+    },
+    {
+      "id": 664,
+      "type": "SetNode",
+      "pos": [
+        -3697,
+        1948
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 70,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "link": 1052
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_ModelBase",
+      "properties": {
+        "previousName": "ModelBase"
+      },
+      "widgets_values": [
+        "ModelBase"
+      ]
+    },
+    {
+      "id": 372,
+      "type": "VAELoader",
+      "pos": [
+        -112,
+        2488
+      ],
+      "size": {
+        "0": 287.5735168457031,
+        "1": 58
+      },
+      "flags": {},
+      "order": 21,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            1109
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "vae-ft-mse-840000-ema-pruned.safetensors"
+      ]
+    },
+    {
+      "id": 393,
+      "type": "PreviewImage",
+      "pos": [
+        548,
+        1909
+      ],
+      "size": {
+        "0": 210,
+        "1": 246
+      },
+      "flags": {},
+      "order": 148,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 708
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      }
+    },
+    {
+      "id": 376,
+      "type": "KSampler",
+      "pos": [
+        -146,
+        1948
+      ],
+      "size": {
+        "0": 315,
+        "1": 446.0000305175781
+      },
+      "flags": {},
+      "order": 124,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1107
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 1105
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 1106,
+          "slot_index": 2
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 684
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": 685,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            687
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        44444444,
+        "fixed",
+        20,
+        10,
+        "dpmpp_3m_sde_gpu",
+        "karras",
+        1
+      ]
+    },
+    {
+      "id": 322,
+      "type": "SetNode",
+      "pos": [
+        -3920,
+        1930
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 72,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 598
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_NbFrame",
+      "properties": {
+        "previousName": "NbFrame"
+      },
+      "widgets_values": [
+        "NbFrame"
+      ]
+    },
+    {
+      "id": 154,
+      "type": "Constant Number",
+      "pos": [
+        -4240,
+        1920
+      ],
+      "size": {
+        "0": 219.25244140625,
+        "1": 122
+      },
+      "flags": {},
+      "order": 22,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "number_as_text",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "number_as_text"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NUMBER",
+          "type": "NUMBER",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            598
+          ],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "title": "Number of frames",
+      "properties": {
+        "Node name for S&R": "Constant Number"
+      },
+      "widgets_values": [
+        "integer",
+        130,
+        ""
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 374,
+      "type": "PrimitiveNode",
+      "pos": [
+        -468,
+        2203
+      ],
+      "size": {
+        "0": 210,
+        "1": 82
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 23,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            685
+          ],
+          "slot_index": 0,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "title": "Primitive - seed",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        44444444,
+        "fixed"
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 690,
+      "type": "Reroute",
+      "pos": [
+        -2312,
+        4026
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 74,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 1112
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "CLIP",
+          "links": [
+            1114,
+            1115
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 422,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1824.265131753961,
+        4212.239124257807
+      ],
+      "size": {
+        "0": 317.2237548828125,
+        "1": 319.89532470703125
+      },
+      "flags": {},
+      "order": 105,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1115
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1118
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "easynegative, badhandv4, (low quality, worst quality:1.4), poorly drawn hands, bad anatomy, monochrome,  long body , bad anatomy, liquid body, malformed, mutated, anatomical nonsense, bad proportions, uncoordinated body, unnatural body, disfigured, ugly, gross proportions, mutation, disfigured, deformed,  mutation, poorlydrawn, bad hand, mutated hand, bad fingers, mutated fingers,   badhandv4, liquid tongue, long neck, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, bad hairs, poorly drawn hairs, fused hairs, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, bad mouth, fused mouth, poorly drawn mouth, bad tongue, big mouth, bad perspective, bad objects placement, NSFW, bad weapon, fused weapon, extra weapons, poorly weapon, bad sword, poor sword, bag, lights on, confetti, reflections, sunlight, sunlight reflections, multiple limbs"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 442,
+      "type": "ControlNetApplyAdvanced",
+      "pos": [
+        450,
+        3870
+      ],
+      "size": {
+        "0": 315,
+        "1": 166
+      },
+      "flags": {},
+      "order": 125,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 1119,
+          "slot_index": 0
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 1118
+        },
+        {
+          "name": "control_net",
+          "type": "CONTROL_NET",
+          "link": 1130
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 775
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            749
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            750
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetApplyAdvanced"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 420,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1661,
+        3959
+      ],
+      "size": {
+        "0": 330.95458984375,
+        "1": 138.66415405273438
+      },
+      "flags": {},
+      "order": 104,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1114
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1119
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "masterpiece, best quality, mid shot, front view, concept art, 1girl, warrior outfit, pretty, running, curious, depth of field, global illumination, (epic composition, epic proportion), remove reflections, Chinatown street"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 683,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -3231,
+        3777
+      ],
+      "size": {
+        "0": 263.9574890136719,
+        "1": 98
+      },
+      "flags": {},
+      "order": 24,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1102
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1112
+          ],
+          "shape": 3,
+          "slot_index": 1
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "dreamshaper_8.safetensors"
+      ]
+    },
+    {
+      "id": 421,
+      "type": "PrimitiveNode",
+      "pos": [
+        1112,
+        4101
+      ],
+      "size": {
+        "0": 210,
+        "1": 82
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 25,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            752
+          ],
+          "slot_index": 0,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "title": "Primitive - seed",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        44444444,
+        "fixed"
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 433,
+      "type": "PreviewImage",
+      "pos": [
+        2123,
+        3759
+      ],
+      "size": {
+        "0": 210,
+        "1": 246
+      },
+      "flags": {},
+      "order": 156,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 765
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      }
+    },
+    {
+      "id": 425,
+      "type": "VAEDecode",
+      "pos": [
+        1867,
+        4045
+      ],
+      "size": {
+        "0": 210,
+        "1": 46
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 150,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 754
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 1120
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            756,
+            765
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 419,
+      "type": "VAELoader",
+      "pos": [
+        1531,
+        3867
+      ],
+      "size": {
+        "0": 287.5735168457031,
+        "1": 58
+      },
+      "flags": {},
+      "order": 26,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            1120
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "vae-ft-mse-840000-ema-pruned.safetensors"
+      ]
+    },
+    {
+      "id": 426,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        2072,
+        4166
+      ],
+      "size": [
+        232.8939666748047,
+        571.340950012207
+      ],
+      "flags": {},
+      "order": 155,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 756
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "Animation_Phase02",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "Animation_Phase02_00001.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif",
+            "frame_rate": 24
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 423,
+      "type": "KSampler",
+      "pos": [
+        1465,
+        4058
+      ],
+      "size": {
+        "0": 315,
+        "1": 446
+      },
+      "flags": {},
+      "order": 141,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1123
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 749
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 750
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 1124
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": 752,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            754
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        44444444,
+        "fixed",
+        20,
+        10,
+        "dpmpp_3m_sde_gpu",
+        "karras",
+        1
+      ]
+    },
+    {
+      "id": 445,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        68,
+        4139
+      ],
+      "size": {
+        "0": 210,
+        "1": 238
+      },
+      "flags": {},
+      "order": 107,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 777
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "LD_animation",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": false,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "LD_animation_00003.gif",
+            "subfolder": "",
+            "type": "temp",
+            "format": "image/gif",
+            "frame_rate": 24
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 435,
+      "type": "ADE_AnimateDiffLoaderGen1",
+      "pos": [
+        -2790,
+        3934
+      ],
+      "size": {
+        "0": 315,
+        "1": 222
+      },
+      "flags": {},
+      "order": 73,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1102
+        },
+        {
+          "name": "context_options",
+          "type": "CONTEXT_OPTIONS",
+          "link": 768
+        },
+        {
+          "name": "motion_lora",
+          "type": "MOTION_LORA",
+          "link": null,
+          "slot_index": 2
+        },
+        {
+          "name": "ad_settings",
+          "type": "AD_SETTINGS",
+          "link": null,
+          "slot_index": 3
+        },
+        {
+          "name": "ad_keyframes",
+          "type": "AD_KEYFRAMES",
+          "link": null,
+          "slot_index": 4
+        },
+        {
+          "name": "sample_settings",
+          "type": "SAMPLE_SETTINGS",
+          "link": null
+        },
+        {
+          "name": "scale_multival",
+          "type": "MULTIVAL",
+          "link": null,
+          "slot_index": 6
+        },
+        {
+          "name": "effect_multival",
+          "type": "MULTIVAL",
+          "link": null,
+          "slot_index": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1123
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ADE_AnimateDiffLoaderGen1"
+      },
+      "widgets_values": [
+        "mm-Stabilized_mid.pth",
+        "sqrt_linear (AnimateDiff)"
+      ]
+    },
+    {
+      "id": 696,
+      "type": "ControlNetLoaderAdvanced",
+      "pos": [
+        -368,
+        3776
+      ],
+      "size": {
+        "0": 367.79998779296875,
+        "1": 58
+      },
+      "flags": {},
+      "order": 27,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "timestep_keyframe",
+          "type": "TIMESTEP_KEYFRAME",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTROL_NET",
+          "type": "CONTROL_NET",
+          "links": [
+            1130
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetLoaderAdvanced"
+      },
+      "widgets_values": [
+        "control_v11p_sd15_openpose.pth"
+      ]
+    },
+    {
+      "id": 424,
+      "type": "EmptyLatentImage",
+      "pos": [
+        1179,
+        4248
+      ],
+      "size": {
+        "0": 210,
+        "1": 106
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 75,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "link": 1131,
+          "widget": {
+            "name": "batch_size"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            1124
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        512,
+        768,
+        77
+      ]
+    },
+    {
+      "id": 697,
+      "type": "GetNode",
+      "pos": [
+        955,
+        4273
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 28,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1131
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame"
+      ]
+    },
+    {
+      "id": 349,
+      "type": "LoadImage",
+      "pos": [
+        -2021.3395603768454,
+        5878.6731102976955
+      ],
+      "size": {
+        "0": 315,
+        "1": 314
+      },
+      "flags": {},
+      "order": 29,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            789
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "Chinatown.png",
+        "image"
+      ]
+    },
+    {
+      "id": 58,
+      "type": "LoadImage",
+      "pos": [
+        -1989.339560376846,
+        6310.6731102976955
+      ],
+      "size": {
+        "0": 274.066162109375,
+        "1": 314
+      },
+      "flags": {},
+      "order": 30,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            656,
+            660
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            629,
+            637,
+            654
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "clipspace/clipspace-mask-7454599.png [input]",
+        "image"
+      ]
+    },
+    {
+      "id": 444,
+      "type": "GetNode",
+      "pos": [
+        -560,
+        4120
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 31,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            776
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame"
+      ]
+    },
+    {
+      "id": 443,
+      "type": "VHS_LoadImages",
+      "pos": [
+        -330,
+        4070
+      ],
+      "size": [
+        244.09658813476562,
+        170
+      ],
+      "flags": {},
+      "order": 81,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_load_cap",
+          "type": "INT",
+          "link": 776,
+          "widget": {
+            "name": "image_load_cap"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            775,
+            777
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImages"
+      },
+      "widgets_values": {
+        "directory": "openpose_running",
+        "image_load_cap": 16,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": 1,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 16,
+            "skip_first_images": 0,
+            "filename": "openpose_running",
+            "type": "input",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 699,
+      "type": "VHS_LoadImages",
+      "pos": [
+        490.61186568882897,
+        6149.114862448572
+      ],
+      "size": [
+        244.09658813476562,
+        170
+      ],
+      "flags": {},
+      "order": 84,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_load_cap",
+          "type": "INT",
+          "link": 1137,
+          "widget": {
+            "name": "image_load_cap"
+          },
+          "slot_index": 0
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1138,
+            1139
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImages"
+      },
+      "widgets_values": {
+        "directory": "openpose_running",
+        "image_load_cap": 16,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": 1,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 16,
+            "skip_first_images": 0,
+            "filename": "openpose_running",
+            "type": "input",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 20,
+      "type": "ControlNetLoaderAdvanced",
+      "pos": [
+        514.6118656888291,
+        5743.114862448572
+      ],
+      "size": {
+        "0": 525.5897216796875,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 32,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "timestep_keyframe",
+          "type": "TIMESTEP_KEYFRAME",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTROL_NET",
+          "type": "CONTROL_NET",
+          "links": [
+            28
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetLoaderAdvanced"
+      },
+      "widgets_values": [
+        "control_v11p_sd15_openpose.pth"
+      ]
+    },
+    {
+      "id": 329,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        878.6118656888293,
+        6171.114862448572
+      ],
+      "size": [
+        210,
+        442
+      ],
+      "flags": {},
+      "order": 108,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1138
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "LD_animation",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": false,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "LD_animation_00001.gif",
+            "subfolder": "",
+            "type": "temp",
+            "format": "image/gif",
+            "frame_rate": 24
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 521,
+      "type": "LoadImage",
+      "pos": [
+        4567.093205184633,
+        6056.84410489075
+      ],
+      "size": {
+        "0": 315,
+        "1": 314.000244140625
+      },
+      "flags": {},
+      "order": 33,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null,
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            890
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "clipspace/clipspace-mask-248475.5.png [input]",
+        "image"
+      ]
+    },
+    {
+      "id": 508,
+      "type": "IPAdapterUnifiedLoader",
+      "pos": [
+        4927.610087404535,
+        5530.291352239796
+      ],
+      "size": {
+        "0": 315,
+        "1": 78
+      },
+      "flags": {},
+      "order": 63,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 879,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            866
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "links": [
+            867,
+            898
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "IPAdapterUnifiedLoader"
+      },
+      "widgets_values": [
+        "STANDARD (medium strength)"
+      ]
+    },
+    {
+      "id": 506,
+      "type": "LoadImage",
+      "pos": [
+        4959.564592097451,
+        5685.66583401369
+      ],
+      "size": [
+        274.066162109375,
+        314.00018310546875
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            880
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "RunningGirl.png",
+        "image"
+      ]
+    },
+    {
+      "id": 527,
+      "type": "LoadImage",
+      "pos": [
+        5600.610087404535,
+        5755.291352239796
+      ],
+      "size": [
+        315,
+        314.0001525878906
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            897
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "Chinatown.png",
+        "image"
+      ]
+    },
+    {
+      "id": 532,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        6772.093205184633,
+        5877.84410489075
+      ],
+      "size": [
+        210,
+        442
+      ],
+      "flags": {},
+      "order": 118,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 902
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 12,
+        "loop_count": 0,
+        "filename_prefix": "LD_animation",
+        "format": "image/webp",
+        "pingpong": false,
+        "save_output": false,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "LD_animation_00002.webp",
+            "subfolder": "",
+            "type": "temp",
+            "format": "image/webp",
+            "frame_rate": 12
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 5,
+      "type": "PrimitiveNode",
+      "pos": [
+        1849.7187624999933,
+        5911.175620849607
+      ],
+      "size": {
+        "0": 210,
+        "1": 82
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 36,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            6
+          ],
+          "slot_index": 0,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "title": "Primitive - seed",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        44444444,
+        "fixed"
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 687,
+      "type": "Constant Number",
+      "pos": [
+        -3220,
+        4290
+      ],
+      "size": {
+        "0": 219.25244140625,
+        "1": 122
+      },
+      "flags": {},
+      "order": 37,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "number_as_text",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "number_as_text"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NUMBER",
+          "type": "NUMBER",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1111
+          ],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "title": "Number of frames",
+      "properties": {
+        "Node name for S&R": "Constant Number"
+      },
+      "widgets_values": [
+        "integer",
+        77,
+        ""
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 689,
+      "type": "SetNode",
+      "pos": [
+        -2880,
+        4370
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 83,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 1111
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_NbFrame_0",
+      "properties": {
+        "previousName": "NbFrame_0"
+      },
+      "widgets_values": [
+        "NbFrame_0"
+      ]
+    },
+    {
+      "id": 323,
+      "type": "GetNode",
+      "pos": [
+        251,
+        6325
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 38,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1137
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame_1",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 621,
+      "type": "GetNode",
+      "pos": [
+        3728.6118656888234,
+        6724.114862448572
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 39,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1015
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame_1",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "KSampler",
+      "pos": [
+        2151,
+        5781
+      ],
+      "size": {
+        "0": 315,
+        "1": 446
+      },
+      "flags": {},
+      "order": 146,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 602
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 610
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 611
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 279
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": 6,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            9
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        44444444,
+        "fixed",
+        35,
+        10,
+        "dpmpp_3m_sde_gpu",
+        "karras",
+        1
+      ]
+    },
+    {
+      "id": 492,
+      "type": "SaveImage",
+      "pos": [
+        2993,
+        5522
+      ],
+      "size": {
+        "0": 315,
+        "1": 270.000244140625
+      },
+      "flags": {},
+      "order": 161,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 948
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "Girl_Run"
+      ]
+    },
+    {
+      "id": 537,
+      "type": "Yoloworld_ModelLoader_Zho",
+      "pos": [
+        4202,
+        6448
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 40,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "yolo_world_model",
+          "type": "YOLOWORLDMODEL",
+          "links": [
+            911
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Yoloworld_ModelLoader_Zho"
+      },
+      "widgets_values": [
+        "yolo_world/s"
+      ]
+    },
+    {
+      "id": 538,
+      "type": "ESAM_ModelLoader_Zho",
+      "pos": [
+        4175,
+        6602
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 41,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "esam_model",
+          "type": "ESAMMODEL",
+          "links": [
+            912
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ESAM_ModelLoader_Zho"
+      },
+      "widgets_values": [
+        "CUDA"
+      ]
+    },
+    {
+      "id": 644,
+      "type": "VHS_LoadImages",
+      "pos": [
+        2672,
+        6794
+      ],
+      "size": [
+        244.09658813476562,
+        194
+      ],
+      "flags": {},
+      "order": 42,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1032
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImages"
+      },
+      "widgets_values": {
+        "directory": "Girl_Run",
+        "image_load_cap": 130,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": 1,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 130,
+            "skip_first_images": 0,
+            "filename": "Girl_Run",
+            "type": "input",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 649,
+      "type": "GetNode",
+      "pos": [
+        4684,
+        6696
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 43,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1034
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame_1",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 648,
+      "type": "VHS_LoadImagesPath",
+      "pos": [
+        4996,
+        6632
+      ],
+      "size": [
+        226.8000030517578,
+        170
+      ],
+      "flags": {},
+      "order": 87,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_load_cap",
+          "type": "INT",
+          "link": 1034,
+          "widget": {
+            "name": "image_load_cap"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1035
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImagesPath"
+      },
+      "widgets_values": {
+        "directory": "E:\\AI\\ComfyUI_portable\\ComfyUI\\output\\Girl_Run_Mask",
+        "image_load_cap": 0,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": "image",
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 0,
+            "skip_first_images": 0,
+            "filename": "E:\\AI\\ComfyUI_portable\\ComfyUI\\output\\Girl_Run_Mask",
+            "type": "path",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 459,
+      "type": "GetNode",
+      "pos": [
+        6308,
+        5627
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 44,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "BASIC_PIPE",
+          "type": "BASIC_PIPE",
+          "links": [
+            794
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_Bpipe",
+      "properties": {},
+      "widgets_values": [
+        "Bpipe"
+      ]
+    },
+    {
+      "id": 528,
+      "type": "ControlNetLoaderAdvanced",
+      "pos": [
+        6496,
+        5730
+      ],
+      "size": {
+        "0": 327.6000061035156,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 45,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "timestep_keyframe",
+          "type": "TIMESTEP_KEYFRAME",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTROL_NET",
+          "type": "CONTROL_NET",
+          "links": [
+            899
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetLoaderAdvanced"
+      },
+      "widgets_values": [
+        "control_v11p_sd15_openpose.pth"
+      ]
+    },
+    {
+      "id": 529,
+      "type": "ControlNetApplyAdvanced",
+      "pos": [
+        7000,
+        5647
+      ],
+      "size": {
+        "0": 315,
+        "1": 166
+      },
+      "flags": {},
+      "order": 117,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 904
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 905
+        },
+        {
+          "name": "control_net",
+          "type": "CONTROL_NET",
+          "link": 899
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 900
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            990
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            991
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetApplyAdvanced"
+      },
+      "widgets_values": [
+        1,
+        0,
+        1
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 684,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -3199,
+        5635
+      ],
+      "size": {
+        "0": 263.9574890136719,
+        "1": 98
+      },
+      "flags": {},
+      "order": 46,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1099
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1132
+          ],
+          "shape": 3,
+          "slot_index": 1
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "dreamshaper_8.safetensors"
+      ]
+    },
+    {
+      "id": 318,
+      "type": "IPAdapterUnifiedLoader",
+      "pos": [
+        -2015,
+        5708
+      ],
+      "size": {
+        "0": 315,
+        "1": 78
+      },
+      "flags": {},
+      "order": 133,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 613,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            583
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "links": [
+            581,
+            640
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "IPAdapterUnifiedLoader"
+      },
+      "widgets_values": [
+        "STANDARD (medium strength)"
+      ]
+    },
+    {
+      "id": 330,
+      "type": "FreeU_V2",
+      "pos": [
+        -2310,
+        5720
+      ],
+      "size": {
+        "0": 315,
+        "1": 130
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 114,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 616
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            613,
+            813
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "FreeU_V2"
+      },
+      "widgets_values": [
+        1.3,
+        1.4,
+        0.9,
+        0.2
+      ]
+    },
+    {
+      "id": 55,
+      "type": "ADE_AnimateDiffUniformContextOptions",
+      "pos": [
+        -3040,
+        5830
+      ],
+      "size": {
+        "0": 310.79998779296875,
+        "1": 270
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 47,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "prev_context",
+          "type": "CONTEXT_OPTIONS",
+          "link": null
+        },
+        {
+          "name": "view_opts",
+          "type": "VIEW_OPTS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTEXT_OPTIONS",
+          "type": "CONTEXT_OPTIONS",
+          "links": [
+            617
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ADE_AnimateDiffUniformContextOptions"
+      },
+      "widgets_values": [
+        12,
+        3,
+        3,
+        "uniform",
+        false,
+        "flat",
+        false,
+        0,
+        1,
+        ""
+      ]
+    },
+    {
+      "id": 335,
+      "type": "ADE_AnimateDiffLoaderGen1",
+      "pos": [
+        -2660,
+        5720
+      ],
+      "size": {
+        "0": 315,
+        "1": 222
+      },
+      "flags": {},
+      "order": 90,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1099
+        },
+        {
+          "name": "context_options",
+          "type": "CONTEXT_OPTIONS",
+          "link": 617
+        },
+        {
+          "name": "motion_lora",
+          "type": "MOTION_LORA",
+          "link": null,
+          "slot_index": 2
+        },
+        {
+          "name": "ad_settings",
+          "type": "AD_SETTINGS",
+          "link": null,
+          "slot_index": 3
+        },
+        {
+          "name": "ad_keyframes",
+          "type": "AD_KEYFRAMES",
+          "link": null,
+          "slot_index": 4
+        },
+        {
+          "name": "sample_settings",
+          "type": "SAMPLE_SETTINGS",
+          "link": null
+        },
+        {
+          "name": "scale_multival",
+          "type": "MULTIVAL",
+          "link": null,
+          "slot_index": 6
+        },
+        {
+          "name": "effect_multival",
+          "type": "MULTIVAL",
+          "link": null,
+          "slot_index": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            616
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ADE_AnimateDiffLoaderGen1"
+      },
+      "widgets_values": [
+        "mm-Stabilized_mid.pth",
+        "sqrt_linear (AnimateDiff)"
+      ]
+    },
+    {
+      "id": 468,
+      "type": "SetNode",
+      "pos": [
+        -2260,
+        5560
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 134,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "link": 813
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null,
+          "slot_index": 0
+        }
+      ],
+      "title": "Set_Model",
+      "properties": {
+        "previousName": "Model"
+      },
+      "widgets_values": [
+        "Model"
+      ]
+    },
+    {
+      "id": 698,
+      "type": "Reroute",
+      "pos": [
+        -640,
+        6070
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 89,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 1132
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "CLIP",
+          "links": [
+            1135,
+            1136,
+            1146
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 360,
+      "type": "Reroute",
+      "pos": [
+        -437.91896165905604,
+        5739.903754404568
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 113,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 1146
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "CLIP",
+          "links": [
+            664
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 157,
+      "type": "ToBasicPipe",
+      "pos": [
+        -160,
+        5690
+      ],
+      "size": {
+        "0": 241.79998779296875,
+        "1": 106
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 159,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 635
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 664
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 550
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 593
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 671
+        }
+      ],
+      "outputs": [
+        {
+          "name": "basic_pipe",
+          "type": "BASIC_PIPE",
+          "links": [
+            595
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ToBasicPipe"
+      }
+    },
+    {
+      "id": 320,
+      "type": "SetNode",
+      "pos": [
+        90,
+        5610
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 162,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "BASIC_PIPE",
+          "type": "BASIC_PIPE",
+          "link": 595
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_Bpipe",
+      "properties": {
+        "previousName": "Bpipe"
+      },
+      "widgets_values": [
+        "Bpipe"
+      ]
+    },
+    {
+      "id": 674,
+      "type": "SetNode",
+      "pos": [
+        -230,
+        5540
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 91,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "link": 1074
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_vae",
+      "properties": {
+        "previousName": "vae"
+      },
+      "widgets_values": [
+        "vae"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "VAELoader",
+      "pos": [
+        -630,
+        5630
+      ],
+      "size": {
+        "0": 287.5735168457031,
+        "1": 58
+      },
+      "flags": {},
+      "order": 48,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            550,
+            1074
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "vae-ft-mse-840000-ema-pruned.safetensors"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -430,
+        6270
+      ],
+      "size": {
+        "0": 317.2237548828125,
+        "1": 319.89532470703125
+      },
+      "flags": {},
+      "order": 112,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1136
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            671,
+            673,
+            1021
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "easynegative, badhandv4, (low quality, worst quality:1.4), poorly drawn hands, bad anatomy, monochrome,  long body , bad anatomy, liquid body, malformed, mutated, anatomical nonsense, bad proportions, uncoordinated body, unnatural body, disfigured, ugly, gross proportions, mutation, disfigured, deformed,  mutation, poorlydrawn, bad hand, mutated hand, bad fingers, mutated fingers,   badhandv4, liquid tongue, long neck, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, bad hairs, poorly drawn hairs, fused hairs, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, bad mouth, fused mouth, poorly drawn mouth, bad tongue, big mouth, bad perspective, bad objects placement, NSFW, bad weapon, fused weapon, extra weapons, poorly weapon, bad sword, poor sword, bag, lights on, confetti, reflections, sunlight, sunlight reflections, multiple limbs"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 3,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -440,
+        5980
+      ],
+      "size": {
+        "0": 330.95458984375,
+        "1": 138.66415405273438
+      },
+      "flags": {},
+      "order": 111,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1135
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            593,
+            672,
+            1020
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "masterpiece, best quality, mid shot, front view, concept art, 1girl, warrior outfit, pretty, running, curious, depth of field, global illumination, (epic composition, epic proportion), remove reflections, Chinatown street"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 623,
+      "type": "SetNode",
+      "pos": [
+        -30,
+        6290
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 132,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "link": 1021
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_neg",
+      "properties": {
+        "previousName": "neg"
+      },
+      "widgets_values": [
+        "neg"
+      ]
+    },
+    {
+      "id": 624,
+      "type": "SetNode",
+      "pos": [
+        -10,
+        6060
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 130,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "link": 1020
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_pos",
+      "properties": {
+        "previousName": "pos"
+      },
+      "widgets_values": [
+        "pos"
+      ]
+    },
+    {
+      "id": 530,
+      "type": "VHS_LoadImages",
+      "pos": [
+        6501,
+        5897
+      ],
+      "size": [
+        244.09658813476562,
+        170
+      ],
+      "flags": {},
+      "order": 96,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_load_cap",
+          "type": "INT",
+          "link": 901,
+          "widget": {
+            "name": "image_load_cap"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            900,
+            902
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImages"
+      },
+      "widgets_values": {
+        "directory": "openpose_running",
+        "image_load_cap": 16,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": 1,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 16,
+            "skip_first_images": 0,
+            "filename": "openpose_running",
+            "type": "input",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 9,
+      "type": "EmptyLatentImage",
+      "pos": [
+        1750,
+        6590
+      ],
+      "size": {
+        "0": 210,
+        "1": 100.5456771850586
+      },
+      "flags": {},
+      "order": 92,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "link": 1140,
+          "widget": {
+            "name": "batch_size"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            278
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        512,
+        768,
+        16
+      ]
+    },
+    {
+      "id": 700,
+      "type": "GetNode",
+      "pos": [
+        1450,
+        6590
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 49,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1140
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame_1",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 703,
+      "type": "Constant Number",
+      "pos": [
+        -3030,
+        6440
+      ],
+      "size": {
+        "0": 219.25244140625,
+        "1": 122
+      },
+      "flags": {},
+      "order": 50,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "number_as_text",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "number_as_text"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NUMBER",
+          "type": "NUMBER",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            1144
+          ],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "title": "Number of frames",
+      "properties": {
+        "Node name for S&R": "Constant Number"
+      },
+      "widgets_values": [
+        "integer",
+        77,
+        ""
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 705,
+      "type": "SetNode",
+      "pos": [
+        -2700,
+        6530
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 93,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 1144
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_NbFrame_1",
+      "properties": {
+        "previousName": "NbFrame_1"
+      },
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 467,
+      "type": "PrimitiveNode",
+      "pos": [
+        7949,
+        5771
+      ],
+      "size": {
+        "0": 210,
+        "1": 82
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 51,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            806
+          ],
+          "slot_index": 0,
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "title": "Primitive - seed",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        44444445,
+        "fixed"
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 596,
+      "type": "SaveImage",
+      "pos": [
+        10987,
+        5591
+      ],
+      "size": {
+        "0": 1019.7073364257812,
+        "1": 1598.306640625
+      },
+      "flags": {},
+      "order": 166,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 979
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "GirlFinal_HD"
+      ]
+    },
+    {
+      "id": 609,
+      "type": "GetNode",
+      "pos": [
+        6480,
+        6796
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 52,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            998,
+            1004
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame_1",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 591,
+      "type": "GetNode",
+      "pos": [
+        9885,
+        5514
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 53,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            971
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_Model",
+      "properties": {},
+      "widgets_values": [
+        "Model"
+      ]
+    },
+    {
+      "id": 595,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        9805.457761528105,
+        5744.394717052343
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 54,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "links": [
+            978
+          ],
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "RealESRGAN_x2plus.pth"
+      ]
+    },
+    {
+      "id": 650,
+      "type": "ImageToMask",
+      "pos": [
+        5305,
+        6893
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 110,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1035
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            1036,
+            1037,
+            1038
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageToMask"
+      },
+      "widgets_values": [
+        "red"
+      ]
+    },
+    {
+      "id": 709,
+      "type": "MaskToImage",
+      "pos": [
+        3978,
+        7107
+      ],
+      "size": {
+        "0": 210,
+        "1": 26
+      },
+      "flags": {},
+      "order": 142,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 1149
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1150
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskToImage"
+      }
+    },
+    {
+      "id": 706,
+      "type": "SaveImage",
+      "pos": [
+        4214,
+        7079
+      ],
+      "size": {
+        "0": 416.47552490234375,
+        "1": 274.1354064941406
+      },
+      "flags": {},
+      "order": 151,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1150
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "Girl_Run_Mask"
+      ]
+    },
+    {
+      "id": 539,
+      "type": "Yoloworld_ESAM_Zho",
+      "pos": [
+        3567,
+        6975
+      ],
+      "size": {
+        "0": 400,
+        "1": 380.00018310546875
+      },
+      "flags": {},
+      "order": 126,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "yolo_world_model",
+          "type": "YOLOWORLDMODEL",
+          "link": 911
+        },
+        {
+          "name": "esam_model",
+          "type": "ESAMMODEL",
+          "link": 912
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 913
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            1149
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Yoloworld_ESAM_Zho"
+      },
+      "widgets_values": [
+        "person",
+        0.1,
+        0.1,
+        2,
+        2,
+        1,
+        true,
+        false,
+        true,
+        true,
+        true,
+        0
+      ]
+    },
+    {
+      "id": 620,
+      "type": "VHS_LoadImagesPath",
+      "pos": [
+        3652,
+        6367
+      ],
+      "size": [
+        226.8000030517578,
+        170
+      ],
+      "flags": {},
+      "order": 85,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image_load_cap",
+          "type": "INT",
+          "link": 1015,
+          "widget": {
+            "name": "image_load_cap"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1016,
+            1018
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImagesPath"
+      },
+      "widgets_values": {
+        "directory": "E:\\AI\\ComfyUI_portable\\ComfyUI\\output\\Girl_Run",
+        "image_load_cap": 0,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": "image",
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 0,
+            "skip_first_images": 0,
+            "filename": "E:\\AI\\ComfyUI_portable\\ComfyUI\\output\\Girl_Run",
+            "type": "path",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 573,
+      "type": "SetNode",
+      "pos": [
+        4153,
+        5670
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 137,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "link": 949
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Set_Latent",
+      "properties": {
+        "previousName": "Latent"
+      },
+      "widgets_values": [
+        "Latent"
+      ]
+    },
+    {
+      "id": 460,
+      "type": "KSampler",
+      "pos": [
+        8247,
+        5554
+      ],
+      "size": {
+        "0": 315,
+        "1": 446
+      },
+      "flags": {},
+      "order": 157,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 969
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 1011
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 1012
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 1152,
+          "slot_index": 3
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": 806,
+          "widget": {
+            "name": "seed"
+          },
+          "slot_index": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            805
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        44444445,
+        "fixed",
+        50,
+        3,
+        "dpmpp_3m_sde",
+        "karras",
+        0.6
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 710,
+      "type": "GetNode",
+      "pos": [
+        8000,
+        5894
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {},
+      "order": 55,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            1152
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_Latent",
+      "properties": {},
+      "widgets_values": [
+        "Latent"
+      ]
+    },
+    {
+      "id": 601,
+      "type": "LoadImage",
+      "pos": [
+        6431.093205184633,
+        6375.84410489075
+      ],
+      "size": [
+        315,
+        314.0001335144043
+      ],
+      "flags": {},
+      "order": 56,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1000
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            1008
+          ],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "clipspace/clipspace-mask-89752.09999999404.png [input]",
+        "image"
+      ]
+    },
+    {
+      "id": 610,
+      "type": "RepeatImageBatch",
+      "pos": [
+        7035,
+        6775
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 95,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1002
+        },
+        {
+          "name": "amount",
+          "type": "INT",
+          "link": 1004,
+          "widget": {
+            "name": "amount"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1003
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RepeatImageBatch"
+      },
+      "widgets_values": [
+        1
+      ]
+    },
+    {
+      "id": 611,
+      "type": "ControlNetLoaderAdvanced",
+      "pos": [
+        7023,
+        5891
+      ],
+      "size": {
+        "0": 327.6000061035156,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": false
+      },
+      "order": 57,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "timestep_keyframe",
+          "type": "TIMESTEP_KEYFRAME",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONTROL_NET",
+          "type": "CONTROL_NET",
+          "links": [
+            1005
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ControlNetLoaderAdvanced"
+      },
+      "widgets_values": [
+        "control_v11p_sd15_lineart.pth"
+      ]
+    },
+    {
+      "id": 608,
+      "type": "RepeatImageBatch",
+      "pos": [
+        6889,
+        6540
+      ],
+      "size": {
+        "0": 315,
+        "1": 58
+      },
+      "flags": {},
+      "order": 94,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1000
+        },
+        {
+          "name": "amount",
+          "type": "INT",
+          "link": 998,
+          "widget": {
+            "name": "amount"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            999
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RepeatImageBatch"
+      },
+      "widgets_values": [
+        1
+      ]
+    },
+    {
+      "id": 606,
+      "type": "EmptyImage",
+      "pos": [
+        6613,
+        6916
+      ],
+      "size": {
+        "0": 315,
+        "1": 130
+      },
+      "flags": {},
+      "order": 58,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1002
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyImage"
+      },
+      "widgets_values": [
+        512,
+        768,
+        1,
+        0
+      ]
+    },
+    {
+      "id": 605,
+      "type": "ImageCompositeMasked",
+      "pos": [
+        7326,
+        6487
+      ],
+      "size": {
+        "0": 315,
+        "1": 146
+      },
+      "flags": {},
+      "order": 116,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "destination",
+          "type": "IMAGE",
+          "link": 999
+        },
+        {
+          "name": "source",
+          "type": "IMAGE",
+          "link": 1003
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 1008
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            995,
+            1001
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageCompositeMasked"
+      },
+      "widgets_values": [
+        0,
+        0,
+        false
+      ]
+    },
+    {
+      "id": 607,
+      "type": "PreviewImage",
+      "pos": [
+        7708,
+        6569
+      ],
+      "size": {
+        "0": 210,
+        "1": 246
+      },
+      "flags": {},
+      "order": 135,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 995
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      }
+    },
+    {
+      "id": 531,
+      "type": "GetNode",
+      "pos": [
+        6360,
+        5845
+      ],
+      "size": {
+        "0": 210,
+        "1": 58
+      },
+      "flags": {
+        "collapsed": true
+      },
+      "order": 59,
+      "mode": 4,
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            901
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Get_NbFrame_1",
+      "properties": {},
+      "widgets_values": [
+        "NbFrame_1"
+      ]
+    },
+    {
+      "id": 646,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        10489,
+        6424
+      ],
+      "size": [
+        358.1123962402344,
+        759.1685943603516
+      ],
+      "flags": {},
+      "order": 97,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1033
+        },
+        {
+          "name": "audio",
+          "type": "VHS_AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null,
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "Animation_Phase03_2step",
+        "format": "image/gif",
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "Animation_Phase03_2step_00005.gif",
+            "subfolder": "",
+            "type": "output",
+            "format": "image/gif",
+            "frame_rate": 24
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 647,
+      "type": "VHS_LoadImages",
+      "pos": [
+        9980,
+        6496
+      ],
+      "size": [
+        244.09658813476562,
+        194
+      ],
+      "flags": {},
+      "order": 60,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "type": "VHS_BatchManager",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1033
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "shape": 3
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [],
+          "shape": 3,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VHS_LoadImages"
+      },
+      "widgets_values": {
+        "directory": "Girl_Run_Final",
+        "image_load_cap": 130,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": 1,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "frame_load_cap": 130,
+            "skip_first_images": 0,
+            "filename": "Girl_Run_Final",
+            "type": "input",
+            "format": "folder",
+            "select_every_nth": 1
+          }
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    }
+  ],
+  "links": [
+    [
+      6,
+      5,
+      0,
+      7,
+      4,
+      "INT"
+    ],
+    [
+      9,
+      7,
+      0,
+      10,
+      0,
+      "LATENT"
+    ],
+    [
+      28,
+      20,
+      0,
+      24,
+      2,
+      "CONTROL_NET"
+    ],
+    [
+      278,
+      9,
+      0,
+      163,
+      0,
+      "*"
+    ],
+    [
+      279,
+      163,
+      0,
+      7,
+      3,
+      "LATENT"
+    ],
+    [
+      550,
+      2,
+      0,
+      157,
+      2,
+      "VAE"
+    ],
+    [
+      581,
+      318,
+      1,
+      317,
+      1,
+      "IPADAPTER"
+    ],
+    [
+      583,
+      318,
+      0,
+      317,
+      0,
+      "MODEL"
+    ],
+    [
+      593,
+      3,
+      0,
+      157,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      595,
+      157,
+      0,
+      320,
+      0,
+      "*"
+    ],
+    [
+      596,
+      321,
+      0,
+      158,
+      0,
+      "BASIC_PIPE"
+    ],
+    [
+      598,
+      154,
+      2,
+      322,
+      0,
+      "*"
+    ],
+    [
+      602,
+      158,
+      1,
+      7,
+      0,
+      "MODEL"
+    ],
+    [
+      610,
+      24,
+      0,
+      7,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      611,
+      24,
+      1,
+      7,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      613,
+      330,
+      0,
+      318,
+      0,
+      "MODEL"
+    ],
+    [
+      616,
+      335,
+      0,
+      330,
+      0,
+      "MODEL"
+    ],
+    [
+      617,
+      55,
+      0,
+      335,
+      1,
+      "CONTEXT_OPTIONS"
+    ],
+    [
+      629,
+      58,
+      1,
+      346,
+      0,
+      "MASK"
+    ],
+    [
+      635,
+      350,
+      0,
+      157,
+      0,
+      "MODEL"
+    ],
+    [
+      637,
+      58,
+      1,
+      352,
+      0,
+      "MASK"
+    ],
+    [
+      640,
+      318,
+      1,
+      350,
+      1,
+      "IPADAPTER"
+    ],
+    [
+      654,
+      58,
+      1,
+      364,
+      0,
+      "*"
+    ],
+    [
+      656,
+      58,
+      0,
+      365,
+      0,
+      "*"
+    ],
+    [
+      658,
+      352,
+      0,
+      363,
+      0,
+      "MASK"
+    ],
+    [
+      660,
+      58,
+      0,
+      366,
+      0,
+      "IMAGE"
+    ],
+    [
+      664,
+      360,
+      0,
+      157,
+      1,
+      "CLIP"
+    ],
+    [
+      665,
+      30,
+      1,
+      367,
+      0,
+      "*"
+    ],
+    [
+      671,
+      6,
+      0,
+      157,
+      4,
+      "CONDITIONING"
+    ],
+    [
+      672,
+      3,
+      0,
+      24,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      673,
+      6,
+      0,
+      24,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      674,
+      158,
+      3,
+      369,
+      0,
+      "*"
+    ],
+    [
+      675,
+      369,
+      0,
+      10,
+      1,
+      "VAE"
+    ],
+    [
+      679,
+      407,
+      0,
+      373,
+      0,
+      "CLIP"
+    ],
+    [
+      680,
+      407,
+      0,
+      375,
+      0,
+      "CLIP"
+    ],
+    [
+      684,
+      387,
+      0,
+      376,
+      3,
+      "LATENT"
+    ],
+    [
+      685,
+      374,
+      0,
+      376,
+      4,
+      "INT"
+    ],
+    [
+      687,
+      376,
+      0,
+      378,
+      0,
+      "LATENT"
+    ],
+    [
+      701,
+      377,
+      0,
+      387,
+      0,
+      "*"
+    ],
+    [
+      708,
+      378,
+      0,
+      393,
+      0,
+      "IMAGE"
+    ],
+    [
+      710,
+      396,
+      0,
+      395,
+      0,
+      "MODEL"
+    ],
+    [
+      712,
+      383,
+      0,
+      396,
+      1,
+      "CONTEXT_OPTIONS"
+    ],
+    [
+      732,
+      401,
+      0,
+      396,
+      0,
+      "MODEL"
+    ],
+    [
+      733,
+      30,
+      0,
+      401,
+      0,
+      "*"
+    ],
+    [
+      749,
+      442,
+      0,
+      423,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      750,
+      442,
+      1,
+      423,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      752,
+      421,
+      0,
+      423,
+      4,
+      "INT"
+    ],
+    [
+      754,
+      423,
+      0,
+      425,
+      0,
+      "LATENT"
+    ],
+    [
+      756,
+      425,
+      0,
+      426,
+      0,
+      "IMAGE"
+    ],
+    [
+      765,
+      425,
+      0,
+      433,
+      0,
+      "IMAGE"
+    ],
+    [
+      768,
+      427,
+      0,
+      435,
+      1,
+      "CONTEXT_OPTIONS"
+    ],
+    [
+      775,
+      443,
+      0,
+      442,
+      3,
+      "IMAGE"
+    ],
+    [
+      776,
+      444,
+      0,
+      443,
+      0,
+      "INT"
+    ],
+    [
+      777,
+      443,
+      0,
+      445,
+      0,
+      "IMAGE"
+    ],
+    [
+      786,
+      317,
+      0,
+      350,
+      0,
+      "MODEL"
+    ],
+    [
+      787,
+      365,
+      0,
+      317,
+      2,
+      "IMAGE"
+    ],
+    [
+      788,
+      364,
+      0,
+      317,
+      3,
+      "MASK"
+    ],
+    [
+      789,
+      349,
+      0,
+      350,
+      2,
+      "IMAGE"
+    ],
+    [
+      790,
+      352,
+      0,
+      350,
+      3,
+      "MASK"
+    ],
+    [
+      793,
+      456,
+      0,
+      457,
+      0,
+      "IMAGE"
+    ],
+    [
+      794,
+      459,
+      0,
+      458,
+      0,
+      "BASIC_PIPE"
+    ],
+    [
+      795,
+      458,
+      3,
+      456,
+      1,
+      "VAE"
+    ],
+    [
+      805,
+      460,
+      0,
+      456,
+      0,
+      "LATENT"
+    ],
+    [
+      806,
+      467,
+      0,
+      460,
+      4,
+      "INT"
+    ],
+    [
+      813,
+      330,
+      0,
+      468,
+      0,
+      "MODEL"
+    ],
+    [
+      831,
+      483,
+      0,
+      482,
+      0,
+      "MODEL"
+    ],
+    [
+      832,
+      487,
+      0,
+      482,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      833,
+      484,
+      0,
+      482,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      834,
+      488,
+      0,
+      482,
+      3,
+      "LATENT"
+    ],
+    [
+      835,
+      483,
+      1,
+      484,
+      0,
+      "CLIP"
+    ],
+    [
+      836,
+      482,
+      0,
+      485,
+      0,
+      "LATENT"
+    ],
+    [
+      838,
+      485,
+      0,
+      486,
+      0,
+      "IMAGE"
+    ],
+    [
+      839,
+      483,
+      1,
+      487,
+      0,
+      "CLIP"
+    ],
+    [
+      840,
+      485,
+      0,
+      489,
+      0,
+      "IMAGE"
+    ],
+    [
+      841,
+      491,
+      0,
+      485,
+      1,
+      "VAE"
+    ],
+    [
+      842,
+      410,
+      0,
+      377,
+      0,
+      "INT"
+    ],
+    [
+      866,
+      508,
+      0,
+      507,
+      0,
+      "MODEL"
+    ],
+    [
+      867,
+      508,
+      1,
+      507,
+      1,
+      "IPADAPTER"
+    ],
+    [
+      879,
+      469,
+      0,
+      508,
+      0,
+      "MODEL"
+    ],
+    [
+      880,
+      506,
+      0,
+      507,
+      2,
+      "IMAGE"
+    ],
+    [
+      890,
+      521,
+      1,
+      522,
+      0,
+      "MASK"
+    ],
+    [
+      893,
+      507,
+      0,
+      525,
+      0,
+      "MODEL"
+    ],
+    [
+      895,
+      526,
+      0,
+      525,
+      3,
+      "MASK"
+    ],
+    [
+      897,
+      527,
+      0,
+      525,
+      2,
+      "IMAGE"
+    ],
+    [
+      898,
+      508,
+      1,
+      525,
+      1,
+      "IPADAPTER"
+    ],
+    [
+      899,
+      528,
+      0,
+      529,
+      2,
+      "CONTROL_NET"
+    ],
+    [
+      900,
+      530,
+      0,
+      529,
+      3,
+      "IMAGE"
+    ],
+    [
+      901,
+      531,
+      0,
+      530,
+      0,
+      "INT"
+    ],
+    [
+      902,
+      530,
+      0,
+      532,
+      0,
+      "IMAGE"
+    ],
+    [
+      904,
+      458,
+      4,
+      529,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      905,
+      458,
+      5,
+      529,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      908,
+      369,
+      0,
+      496,
+      1,
+      "VAE"
+    ],
+    [
+      911,
+      537,
+      0,
+      539,
+      0,
+      "YOLOWORLDMODEL"
+    ],
+    [
+      912,
+      538,
+      0,
+      539,
+      1,
+      "ESAMMODEL"
+    ],
+    [
+      913,
+      536,
+      0,
+      539,
+      2,
+      "IMAGE"
+    ],
+    [
+      916,
+      535,
+      0,
+      507,
+      3,
+      "MASK"
+    ],
+    [
+      920,
+      545,
+      0,
+      540,
+      0,
+      "IMAGE"
+    ],
+    [
+      923,
+      535,
+      0,
+      526,
+      0,
+      "MASK"
+    ],
+    [
+      947,
+      10,
+      0,
+      575,
+      0,
+      "IMAGE"
+    ],
+    [
+      948,
+      575,
+      0,
+      492,
+      0,
+      "IMAGE"
+    ],
+    [
+      949,
+      496,
+      0,
+      573,
+      0,
+      "LATENT"
+    ],
+    [
+      969,
+      525,
+      0,
+      460,
+      0,
+      "MODEL"
+    ],
+    [
+      971,
+      591,
+      0,
+      590,
+      1,
+      "MODEL"
+    ],
+    [
+      972,
+      456,
+      0,
+      590,
+      0,
+      "IMAGE"
+    ],
+    [
+      977,
+      458,
+      3,
+      590,
+      4,
+      "VAE"
+    ],
+    [
+      978,
+      595,
+      0,
+      590,
+      5,
+      "UPSCALE_MODEL"
+    ],
+    [
+      979,
+      590,
+      0,
+      596,
+      0,
+      "IMAGE"
+    ],
+    [
+      990,
+      529,
+      0,
+      600,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      991,
+      529,
+      1,
+      600,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      995,
+      605,
+      0,
+      607,
+      0,
+      "IMAGE"
+    ],
+    [
+      998,
+      609,
+      0,
+      608,
+      1,
+      "INT"
+    ],
+    [
+      999,
+      608,
+      0,
+      605,
+      0,
+      "IMAGE"
+    ],
+    [
+      1000,
+      601,
+      0,
+      608,
+      0,
+      "IMAGE"
+    ],
+    [
+      1001,
+      605,
+      0,
+      600,
+      3,
+      "IMAGE"
+    ],
+    [
+      1002,
+      606,
+      0,
+      610,
+      0,
+      "IMAGE"
+    ],
+    [
+      1003,
+      610,
+      0,
+      605,
+      1,
+      "IMAGE"
+    ],
+    [
+      1004,
+      609,
+      0,
+      610,
+      1,
+      "INT"
+    ],
+    [
+      1005,
+      611,
+      0,
+      600,
+      2,
+      "CONTROL_NET"
+    ],
+    [
+      1008,
+      601,
+      1,
+      605,
+      2,
+      "MASK"
+    ],
+    [
+      1011,
+      600,
+      0,
+      460,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      1012,
+      600,
+      1,
+      460,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      1013,
+      456,
+      0,
+      618,
+      0,
+      "IMAGE"
+    ],
+    [
+      1015,
+      621,
+      0,
+      620,
+      0,
+      "INT"
+    ],
+    [
+      1016,
+      620,
+      0,
+      536,
+      0,
+      "*"
+    ],
+    [
+      1018,
+      620,
+      0,
+      496,
+      0,
+      "IMAGE"
+    ],
+    [
+      1019,
+      590,
+      0,
+      622,
+      0,
+      "IMAGE"
+    ],
+    [
+      1020,
+      3,
+      0,
+      624,
+      0,
+      "*"
+    ],
+    [
+      1021,
+      6,
+      0,
+      623,
+      0,
+      "*"
+    ],
+    [
+      1022,
+      625,
+      0,
+      590,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      1023,
+      626,
+      0,
+      590,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      1032,
+      644,
+      0,
+      450,
+      0,
+      "IMAGE"
+    ],
+    [
+      1033,
+      647,
+      0,
+      646,
+      0,
+      "IMAGE"
+    ],
+    [
+      1034,
+      649,
+      0,
+      648,
+      0,
+      "INT"
+    ],
+    [
+      1035,
+      648,
+      0,
+      650,
+      0,
+      "IMAGE"
+    ],
+    [
+      1036,
+      650,
+      0,
+      535,
+      0,
+      "*"
+    ],
+    [
+      1037,
+      650,
+      0,
+      545,
+      0,
+      "MASK"
+    ],
+    [
+      1038,
+      650,
+      0,
+      523,
+      0,
+      "MASK"
+    ],
+    [
+      1045,
+      658,
+      0,
+      657,
+      1,
+      "MODEL"
+    ],
+    [
+      1046,
+      662,
+      0,
+      657,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      1047,
+      663,
+      0,
+      657,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      1048,
+      659,
+      0,
+      657,
+      5,
+      "UPSCALE_MODEL"
+    ],
+    [
+      1052,
+      30,
+      0,
+      664,
+      0,
+      "*"
+    ],
+    [
+      1054,
+      665,
+      0,
+      657,
+      0,
+      "IMAGE"
+    ],
+    [
+      1056,
+      657,
+      0,
+      666,
+      1,
+      "IMAGE"
+    ],
+    [
+      1072,
+      663,
+      0,
+      672,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      1073,
+      662,
+      0,
+      672,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      1074,
+      2,
+      0,
+      674,
+      0,
+      "*"
+    ],
+    [
+      1075,
+      675,
+      0,
+      657,
+      4,
+      "VAE"
+    ],
+    [
+      1076,
+      675,
+      0,
+      672,
+      4,
+      "VAE"
+    ],
+    [
+      1082,
+      665,
+      0,
+      666,
+      0,
+      "IMAGE"
+    ],
+    [
+      1083,
+      677,
+      0,
+      672,
+      5,
+      "UPSCALE_MODEL"
+    ],
+    [
+      1087,
+      680,
+      0,
+      672,
+      1,
+      "MODEL"
+    ],
+    [
+      1090,
+      657,
+      0,
+      670,
+      0,
+      "IMAGE"
+    ],
+    [
+      1091,
+      672,
+      0,
+      670,
+      1,
+      "IMAGE"
+    ],
+    [
+      1092,
+      657,
+      0,
+      672,
+      0,
+      "IMAGE"
+    ],
+    [
+      1096,
+      672,
+      0,
+      681,
+      1,
+      "IMAGE"
+    ],
+    [
+      1097,
+      665,
+      0,
+      681,
+      0,
+      "IMAGE"
+    ],
+    [
+      1099,
+      684,
+      0,
+      335,
+      0,
+      "MODEL"
+    ],
+    [
+      1102,
+      683,
+      0,
+      435,
+      0,
+      "MODEL"
+    ],
+    [
+      1104,
+      378,
+      0,
+      686,
+      0,
+      "IMAGE"
+    ],
+    [
+      1105,
+      373,
+      0,
+      376,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      1106,
+      375,
+      0,
+      376,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      1107,
+      396,
+      0,
+      376,
+      0,
+      "MODEL"
+    ],
+    [
+      1109,
+      372,
+      0,
+      378,
+      1,
+      "VAE"
+    ],
+    [
+      1111,
+      687,
+      2,
+      689,
+      0,
+      "*"
+    ],
+    [
+      1112,
+      683,
+      1,
+      690,
+      0,
+      "*"
+    ],
+    [
+      1114,
+      690,
+      0,
+      420,
+      0,
+      "CLIP"
+    ],
+    [
+      1115,
+      690,
+      0,
+      422,
+      0,
+      "CLIP"
+    ],
+    [
+      1118,
+      422,
+      0,
+      442,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      1119,
+      420,
+      0,
+      442,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      1120,
+      419,
+      0,
+      425,
+      1,
+      "VAE"
+    ],
+    [
+      1123,
+      435,
+      0,
+      423,
+      0,
+      "MODEL"
+    ],
+    [
+      1124,
+      424,
+      0,
+      423,
+      3,
+      "LATENT"
+    ],
+    [
+      1130,
+      696,
+      0,
+      442,
+      2,
+      "CONTROL_NET"
+    ],
+    [
+      1131,
+      697,
+      0,
+      424,
+      0,
+      "INT"
+    ],
+    [
+      1132,
+      684,
+      1,
+      698,
+      0,
+      "*"
+    ],
+    [
+      1135,
+      698,
+      0,
+      3,
+      0,
+      "CLIP"
+    ],
+    [
+      1136,
+      698,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      1137,
+      323,
+      0,
+      699,
+      0,
+      "INT"
+    ],
+    [
+      1138,
+      699,
+      0,
+      329,
+      0,
+      "IMAGE"
+    ],
+    [
+      1139,
+      699,
+      0,
+      24,
+      3,
+      "IMAGE"
+    ],
+    [
+      1140,
+      700,
+      0,
+      9,
+      0,
+      "INT"
+    ],
+    [
+      1144,
+      703,
+      2,
+      705,
+      0,
+      "*"
+    ],
+    [
+      1146,
+      698,
+      0,
+      360,
+      0,
+      "*"
+    ],
+    [
+      1149,
+      539,
+      1,
+      709,
+      0,
+      "MASK"
+    ],
+    [
+      1150,
+      709,
+      0,
+      706,
+      0,
+      "IMAGE"
+    ],
+    [
+      1152,
+      710,
+      0,
+      460,
+      3,
+      "LATENT"
+    ]
+  ],
+  "groups": [
+    {
+      "title": "KSampler & OUT",
+      "bounding": [
+        1868,
+        5437,
+        1595,
+        1015
+      ],
+      "color": "#88A",
+      "font_size": 48
+    },
+    {
+      "title": "ControlNet",
+      "bounding": [
+        259,
+        5445,
+        1475,
+        1263
+      ],
+      "color": "#8A8",
+      "font_size": 48
+    },
+    {
+      "title": "IPADAPTER",
+      "bounding": [
+        -2029,
+        5447,
+        1280,
+        1271
+      ],
+      "color": "#8AA",
+      "font_size": 48
+    },
+    {
+      "title": "PROMPT",
+      "bounding": [
+        -693,
+        5445,
+        928,
+        1262
+      ],
+      "color": "#3f789e",
+      "font_size": 48
+    },
+    {
+      "title": "AnimatedDiff",
+      "bounding": [
+        -3239,
+        5456,
+        1138,
+        1260
+      ],
+      "color": "#b58b2a",
+      "font_size": 48
+    },
+    {
+      "title": "Latent",
+      "bounding": [
+        1740,
+        6471,
+        392,
+        235
+      ],
+      "color": "#a1309b",
+      "font_size": 48
+    },
+    {
+      "title": "AnimateDiff",
+      "bounding": [
+        -3228,
+        1763,
+        1084,
+        782
+      ],
+      "color": "#b58b2a",
+      "font_size": 48
+    },
+    {
+      "title": "PROMPT",
+      "bounding": [
+        -2044,
+        1719,
+        971,
+        1038
+      ],
+      "color": "#3f789e",
+      "font_size": 48
+    },
+    {
+      "title": "KSampler & OUT",
+      "bounding": [
+        -551,
+        1749,
+        1352,
+        1029
+      ],
+      "color": "#88A",
+      "font_size": 48
+    },
+    {
+      "title": "Latent",
+      "bounding": [
+        -866,
+        2823,
+        488,
+        269
+      ],
+      "color": "#a1309b",
+      "font_size": 48
+    },
+    {
+      "title": "KSampler & OUT",
+      "bounding": [
+        1082,
+        3650,
+        1300,
+        1051
+      ],
+      "color": "#88A",
+      "font_size": 48
+    },
+    {
+      "title": "ControlNet",
+      "bounding": [
+        -584,
+        3635,
+        1563,
+        1261
+      ],
+      "color": "#8A8",
+      "font_size": 48
+    },
+    {
+      "title": "PROMPT",
+      "bounding": [
+        -1979,
+        3648,
+        994,
+        975
+      ],
+      "color": "#3f789e",
+      "font_size": 48
+    },
+    {
+      "title": "AnimateDiff",
+      "bounding": [
+        -3240,
+        3674,
+        1116,
+        1248
+      ],
+      "color": "#b58b2a",
+      "font_size": 48
+    },
+    {
+      "title": "ControlNet",
+      "bounding": [
+        6416,
+        5411,
+        1556,
+        1600
+      ],
+      "color": "#8A8",
+      "font_size": 48
+    },
+    {
+      "title": "KSampler & Out",
+      "bounding": [
+        8004,
+        5411,
+        1489,
+        1147
+      ],
+      "color": "#88A",
+      "font_size": 48
+    },
+    {
+      "title": "IPADAPTER",
+      "bounding": [
+        4553,
+        5402,
+        1823,
+        1714
+      ],
+      "color": "#8AA",
+      "font_size": 48
+    },
+    {
+      "title": "UPSCALE",
+      "bounding": [
+        9792,
+        5397,
+        2313,
+        1758
+      ],
+      "color": "#b06634",
+      "font_size": 48
+    },
+    {
+      "title": "CACHE",
+      "bounding": [
+        3644,
+        5786,
+        491,
+        1105
+      ],
+      "color": "#444",
+      "font_size": 48
+    },
+    {
+      "title": "UPSCALE x1>x2>x4",
+      "bounding": [
+        12239,
+        7622,
+        5330,
+        5958
+      ],
+      "color": "#b06634",
+      "font_size": 48
+    },
+    {
+      "title": "Random images",
+      "bounding": [
+        -2463,
+        -9,
+        3539,
+        1029
+      ],
+      "color": "#3f789e",
+      "font_size": 24
+    },
+    {
+      "title": "Model",
+      "bounding": [
+        -4348,
+        1804,
+        1016,
+        503
+      ],
+      "color": "#8A8",
+      "font_size": 24
+    },
+    {
+      "title": "AnimateDiff",
+      "bounding": [
+        -4590,
+        1574,
+        6232,
+        1742
+      ],
+      "color": "#3f789e",
+      "font_size": 24
+    },
+    {
+      "title": "Group",
+      "bounding": [
+        -2888,
+        5859,
+        140,
+        80
+      ],
+      "color": "#3f789e",
+      "font_size": 24
+    },
+    {
+      "title": "First pass",
+      "bounding": [
+        -3692,
+        5307,
+        8089,
+        2230
+      ],
+      "color": "#3f789e",
+      "font_size": 24
+    },
+    {
+      "title": "Running with open pose",
+      "bounding": [
+        -3384,
+        3616,
+        6031,
+        1421
+      ],
+      "color": "#3f789e",
+      "font_size": 24
+    },
+    {
+      "title": "Group",
+      "bounding": [
+        4746,
+        4520,
+        4992,
+        2642
+      ],
+      "color": "#3f789e",
+      "font_size": 24
+    }
+  ],
+  "config": {},
+  "extra": {
+    "groupNodes": {},
+    "ds": {
+      "scale": 0.37974983358324177,
+      "offset": [
+        -5208.744178050334,
+        -5280.121054152547
+      ]
+    }
+  },
+  "version": 0.4
+}
